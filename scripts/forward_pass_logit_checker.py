@@ -29,6 +29,8 @@ from tunix.models.gemma3 import model as gemma3_model_lib
 from tunix.models.gemma3 import params as gemma3_params_lib
 
 
+import utils.transport
+import utils.session
 def load_gemma3_model(mesh):
   config = (
       gemma3_model_lib.ModelConfig.gemma3_27b()
